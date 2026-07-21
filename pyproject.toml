@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echosafe"
+version = "0.1.0"
+description = "Minimal EchoSafe graph anomaly detection implementation."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "dgl",
+    "numpy",
+    "scikit-learn",
+    "torch",
+]
+
+[project.scripts]
+echosafe = "echo_safe.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
