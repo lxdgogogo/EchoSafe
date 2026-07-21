@@ -4,7 +4,7 @@ This repository provides a minimal example implementation of EchoSafe, a graph a
 
 ## Installation
 
-EchoSafe requires Python 3.9 or later.
+EchoSafe requires Python 3.5 or later.
 
 ```bash
 python -m venv .venv
